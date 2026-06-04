@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Technical Visuals"
+  short_description: "Dark technical LinkedIn visuals."
+  default_prompt: "Create three LinkedIn image options for this technical post."

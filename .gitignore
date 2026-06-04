@@ -1,0 +1,9 @@
+# local/generated outputs
+generated-media/
+.DS_Store
+
+# local secrets/config
+.env
+.env.*
+.typefully/
+*.log
