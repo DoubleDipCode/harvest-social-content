@@ -7,7 +7,6 @@ This repo contains a small skill pack for harvesting Codex/agent sessions into:
 - LinkedIn posts
 - X threads
 - lead magnet ideas and comment-keyword CTAs
-- LinkedIn image directions
 - Typefully draft workflows
 
 The core idea: execution sessions should stay focused. Harvest useful ideas later in a separate content session.
@@ -17,14 +16,13 @@ The core idea: execution sessions should stay focused. Harvest useful ideas late
 | Skill | Purpose |
 | --- | --- |
 | `harvest-social-content` | Reads a thread/session/transcript as source material and drafts LinkedIn, X, lead magnet, CTA, source notes, and Typefully-ready content. |
-| `linkedin-technical-visuals` | Creates three LinkedIn visual directions for technical/agentic posts, loosely following a dark agent-infrastructure editorial style. |
 
 ## Recommended Install: Skills CLI
 
 If your agent supports the open Agent Skills ecosystem, install directly from GitHub:
 
 ```bash
-npx skills add DoubleDipCode/harvest-social-content --skill harvest-social-content linkedin-technical-visuals
+npx skills add DoubleDipCode/harvest-social-content --skill harvest-social-content
 ```
 
 Use one skill without installing:
@@ -42,7 +40,7 @@ Codex can use skills from its configured skills directories or from a project wo
 Global install with the Skills CLI:
 
 ```bash
-npx skills add DoubleDipCode/harvest-social-content --skill harvest-social-content linkedin-technical-visuals -g
+npx skills add DoubleDipCode/harvest-social-content --skill harvest-social-content -g
 ```
 
 Manual install:
@@ -50,7 +48,6 @@ Manual install:
 ```bash
 mkdir -p ~/.codex/skills
 cp -R harvest-social-content ~/.codex/skills/
-cp -R linkedin-technical-visuals ~/.codex/skills/
 ```
 
 Project-local usage: clone this repo into a workspace and tell Codex:
@@ -64,7 +61,7 @@ Use the skill at ./harvest-social-content to harvest codex://threads/<thread-id>
 Install with the Skills CLI if available:
 
 ```bash
-npx skills add DoubleDipCode/harvest-social-content --skill harvest-social-content linkedin-technical-visuals -g
+npx skills add DoubleDipCode/harvest-social-content --skill harvest-social-content -g
 ```
 
 Manual install options:
@@ -73,12 +70,10 @@ Manual install options:
 # User-level
 mkdir -p ~/.claude/skills
 cp -R harvest-social-content ~/.claude/skills/
-cp -R linkedin-technical-visuals ~/.claude/skills/
 
 # Project-level, if your Claude Code setup loads project skills
 mkdir -p .claude/skills
 cp -R harvest-social-content .claude/skills/
-cp -R linkedin-technical-visuals .claude/skills/
 ```
 
 Then prompt Claude Code with:
@@ -98,11 +93,6 @@ harvest-social-content/
   SKILL.md
   references/
   agents/
-linkedin-technical-visuals/
-  SKILL.md
-  references/
-  assets/
-  agents/
 ```
 
 Keep each `SKILL.md` at the top of its skill folder. Do not include secrets, local config, or generated one-off media in the zip.
@@ -115,7 +105,6 @@ If your ChatGPT workspace does not support Skills yet, use the generic fallback:
 
 1. Open `harvest-social-content/SKILL.md` and paste it into a Project instruction or Custom GPT instruction.
 2. Upload or paste the relevant files from `references/` when needed.
-3. For LinkedIn image style, paste `linkedin-technical-visuals/SKILL.md` and `references/style-guide.md` into the same Project or Custom GPT context.
 
 This fallback will not automatically provide local filesystem/thread tools, but it preserves the workflow and output structure.
 
@@ -126,12 +115,11 @@ Any agent can use the skills as plain instructions:
 1. Read `harvest-social-content/SKILL.md`.
 2. Read `references/platform-formats.md` before drafting.
 3. Read `references/harvest-lens.md` for long or messy sessions.
-4. If creating LinkedIn images, read `linkedin-technical-visuals/SKILL.md` and `references/style-guide.md` before generating image prompts.
 
 ## Example Prompt
 
 ```text
-Harvest this Codex thread into a LinkedIn post, X thread, comment-keyword lead magnet, and three LinkedIn image options:
+Harvest this Codex thread into a LinkedIn post, X thread, and comment-keyword lead magnet:
 
 codex://threads/<thread-id>
 
@@ -162,7 +150,6 @@ Validate each skill folder before publishing:
 
 ```bash
 python3 /path/to/skill-creator/scripts/quick_validate.py harvest-social-content
-python3 /path/to/skill-creator/scripts/quick_validate.py linkedin-technical-visuals
 ```
 
 ## References

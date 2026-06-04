@@ -11,8 +11,6 @@ Harvest useful ideas from a Codex thread into publishable social drafts while tr
 
 When the user wants lead capture, also turn the harvested idea into a lightweight lead magnet concept and a "comment keyword" CTA plan.
 
-When the user wants LinkedIn content, generate three distinct image concepts/options with the `imagegen` skill unless they explicitly opt out. Present all three for choice before treating any one image as final.
-
 When the strongest lead magnet is the skill itself, package the skill as a public, inspectable skill pack rather than turning it into a PDF. Treat the GitHub repo/install command as the offer, and use comment-keyword social posts to distribute it.
 
 ## Inputs
@@ -71,33 +69,10 @@ When available, compose this skill with the user's installed writing skills:
 
 - Use `social-content` for platform-specific LinkedIn and X/Twitter patterns, hooks, and engagement strategy.
 - Use `lead-magnets` when the user wants a content upgrade, downloadable, free resource, "comment for X" offer, or email-capture asset.
-- Use `linkedin-technical-visuals` to shape LinkedIn image concepts/prompts for technical, agentic, skills, CLI/API, automation, and developer-workflow posts.
-- Use `imagegen` for LinkedIn visual options. Generate three raster image variants by default.
 - Use `copywriting` to sharpen clarity, specificity, benefit framing, and CTA options.
 - Use `copy-editing` or `stop-slop` when the draft sounds generic, inflated, or too obviously AI-written.
 
 Apply those skills after harvesting the angle and before returning the final drafts. Do not let companion skills override the read-only handling of the source thread.
-
-## LinkedIn Visual Branch
-
-For LinkedIn posts, create three image options that support the idea without relying on tiny text. Use distinct creative directions such as:
-
-- Conceptual/editorial visual: a clean metaphor for the core insight.
-- Workflow/productivity visual: a tasteful diagram-like scene or abstract workspace.
-- Social-post visual: a polished image that reinforces the LinkedIn post's main point, such as focused work becoming a public insight.
-
-Rules:
-
-- Use `imagegen` built-in mode by default.
-- For technical/agentic posts, load `linkedin-technical-visuals` first and follow its dark technical/editorial guidance.
-- The three default LinkedIn image options are for the LinkedIn post, not the lead magnet.
-- Generate lead-magnet mockup images only when the user explicitly asks for visuals for the downloadable resource.
-- For technical/agentic workflow posts, prefer a dark high-contrast interface aesthetic: large readable headline, terminal/API/skill panels, neon blue/green accents, soft depth, blurred dashboard background, and crisp agent-infrastructure motifs.
-- Avoid fake UI details, tiny unreadable text, logos, watermarks, and platform badges unless explicitly provided.
-- Prefer professional editorial/productivity imagery over generic stock-photo scenes.
-- Make the image suitable for LinkedIn feed preview: clear focal point, strong composition, no dense copy.
-- Present the three options for user choice before finalizing a selected image.
-- If Typefully is being used, upload/attach all three options only when the user asks or when the platform supports multiple media for the draft. Otherwise attach only the selected image.
 
 ## Lead Magnet Branch
 
@@ -120,7 +95,7 @@ Default offer:
 - Public GitHub repo containing the skill folder(s), README, and examples.
 - Install command for `npx skills add <owner>/<repo> --skill <skill-name>`.
 - A short example prompt showing how to use the skill.
-- Example output showing LinkedIn, X, lead magnet, image options, and Typefully draft flow.
+- Example output showing LinkedIn, X, lead magnet, and Typefully draft flow.
 
 Best practices:
 
@@ -175,11 +150,6 @@ Use this structure unless the user requests another:
 - Comment CTA: <keyword and CTA copy>
 - Fulfillment Copy: <DM/email text>
 - Capture Notes: <gating and form notes>
-
-**LinkedIn Image Options**
-- Option 1: <concept and image>
-- Option 2: <concept and image>
-- Option 3: <concept and image>
 
 **Source Notes**
 - <harvested detail>
