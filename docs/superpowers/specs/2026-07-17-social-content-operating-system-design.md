@@ -105,6 +105,53 @@ For each source:
 
 Downloaded media stays outside Git unless Anton requests otherwise.
 
+## Creator Research Integration
+
+The repository's `creator-research` skill is the canonical workflow for a bounded public creator watchlist and recurring source discovery. It adapts useful research patterns from multi-platform “head of content” systems without importing their credential stack, automatic content generation, or engagement-equals-quality assumptions.
+
+### Role in the system
+
+Creator research sits upstream of source intake:
+
+```text
+creator watchlist
+  → read-only collection
+  → timestamped run evidence
+  → relevance and evidence qualification
+  → original-post inspection
+  → normal source package
+  → idea bank / systems / post formats
+  → M/W/F heartbeat suggestion
+  → draft only when authorized
+```
+
+The discovery run is not itself a content brief. A source package under `content/sources/` remains the canonical artifact whenever a creator post is promoted for later content decisions.
+
+### Watchlist
+
+- `content/inspiration/linkedin-creators.md` is the canonical LinkedIn watchlist.
+- Keep no more than 30 active creators unless a larger list has a specific operational benefit.
+- Every creator needs a direct audience/pillar rationale and a statement of the firsthand perspective Anton could add.
+- Popularity alone is not a selection criterion.
+- Review the list periodically and remove generic news aggregators, engagement-bait accounts, political material, and persistent low-fit sources.
+
+### Run contract
+
+- Durable public-safe artifacts live under `content/inspiration/linkedin-feed/runs/<run-id>/`.
+- Raw payloads and downloaded media live under `.local/creator-research/<run-id>/` and stay outside Git.
+- Record method, time window, attempted and represented creators, item count, visible fields, failures, cost, and sampling limits.
+- Never store credentials, private feed URLs, contact details, private analytics, authenticated media URLs, or individual interaction histories.
+
+### Qualification
+
+Qualify audience fit, operator specificity, Anton's additive authority, evidence access, and freshness before considering visible engagement. Relative performance may be recorded only against at least five comparable posts from the same creator and time window. Visible metrics remain directional and never imply reach, audience quality, truth, or causal effectiveness.
+
+Inspect the original post and relevant visuals before promotion. Record creator claims separately from observations and repository inference. Do not draft from a high-performing post unless Anton has relevant firsthand evidence or explicitly wants attributed source commentary.
+
+### Automation handoff
+
+The one-time Helium creator-feed setup establishes the initial watchlist and most reliable saved feed. Later read-only runs use the creator-research contract. The recurring M/W/F heartbeat may consume qualified candidates, but it must include the source, pillar, weekly role, format, reader consequence, available evidence, missing evidence, and next step. When firsthand interpretation is missing, it asks Anton one focused question rather than producing filler.
+
 ## Thread Harvesting Integration
 
 The repository's `harvest-social-content` skill is the canonical workflow for Codex threads and long implementation sessions.
@@ -129,6 +176,14 @@ The repository's `harvest-social-content` skill is the canonical workflow for Co
 9. Run finished prose through `stop-slop`.
 
 The local skill's existing output shape remains available, but the repository operating default overrides its multi-platform default: LinkedIn comes first, and other platform versions are opt-in or downstream adaptations.
+
+## Strategic Content Decision Pressure Test
+
+Use `creator-research/references/decision-pressure-test.md` when a consequential editorial decision has a real trade-off. This is a lens-based adaptation of a marketing council: it preserves structured disagreement and the requirement to name evidence that would settle it, without simulating celebrity marketers.
+
+Select three to five relevant lenses and always include the skeptical/base-rate challenge. Available lenses cover audience and positioning, reader usefulness, firsthand evidence, distribution, distinctive memory, product fit, and base rates. Map the underlying disagreement—such as reach versus resonance or timeliness versus durability—then make a recommendation fitted to current evidence, state the strongest objection, and define a tripwire.
+
+Do not run the pressure test for routine wording or format choices. Save a durable decision under `content/decisions/` only when it affects more than one post or changes the operating system.
 
 ## Lead Magnet Integration
 
@@ -170,16 +225,18 @@ For public agent skills, keep the skill inspectable. If lead capture matters, ga
 
 ## Content Production Flow
 
-1. **Capture:** ingest the source and store provenance.
-2. **Harvest:** extract the idea, system, tension, and evidence.
-3. **Connect:** map the source to one content pillar and weekly slot.
-4. **Interview:** ask one focused question when Anton-specific evidence is missing.
-5. **Outline:** use AI to organize Anton's thinking, not impersonate him.
-6. **Draft:** write the LinkedIn version after content creation is authorized.
-7. **Quality gate:** verify claims, enforce boundaries, preserve attribution, and run `stop-slop`.
-8. **Review:** create a Typefully LinkedIn draft tagged `Needs Review`, with private source notes in the scratchpad.
-9. **Approve:** Anton approves the exact text before any scheduling action.
-10. **Publish and learn:** record the published URL and review public performance through Apify.
+1. **Discover:** when useful, run bounded creator research and qualify sources without social interaction.
+2. **Capture:** ingest the selected source and store provenance.
+3. **Harvest:** extract the idea, system, tension, and evidence.
+4. **Connect:** map the source to one content pillar and weekly slot.
+5. **Pressure-test:** for a consequential choice, map genuine disagreements and evidence that would settle them.
+6. **Interview:** ask one focused question when Anton-specific evidence is missing.
+7. **Outline:** use AI to organize Anton's thinking, not impersonate him.
+8. **Draft:** write the LinkedIn version after content creation is authorized.
+9. **Quality gate:** verify claims, enforce boundaries, preserve attribution, and run `stop-slop`.
+10. **Review:** create a Typefully LinkedIn draft tagged `Needs Review`, with private source notes in the scratchpad.
+11. **Approve:** Anton approves the exact text before any scheduling action.
+12. **Publish and learn:** record the published URL and review public performance through Apify.
 
 ## Typefully Integration
 
@@ -267,19 +324,25 @@ Publicly observable product features and generalized operational lessons are nor
 ## Repository Responsibilities
 
 - `content/sources/` stores source notes, transcripts, and analysis.
+- `content/inspiration/linkedin-creators.md` stores the bounded public LinkedIn creator watchlist.
+- `content/inspiration/linkedin-feed/runs/` stores public-safe creator-research manifests, qualified candidates, and run summaries.
 - `content/idea-bank.md` stores reusable ideas and evidence gaps.
 - `content/systems.md` stores repeatable workflows and frameworks.
+- `content/decisions/` stores only strategic content decisions that affect more than one post or alter the operating system.
 - `content/voice.md` stores durable audience, voice, goal, and boundary decisions.
 - `content/drafts/linkedin/` stores local LinkedIn drafts.
 - `content/drafts/x/` and `content/drafts/instagram/` store downstream adaptations.
 - `content/published.md` stores confirmed published posts and performance notes.
 - A lead-magnet library will store reusable assets, source provenance, fulfillment copy, and product alignment.
 
-The `AGENTS.md`, README, local `harvest-social-content` skill, Typefully workflow, and analytics instructions should all point to this specification after implementation.
+The `AGENTS.md`, README, local `harvest-social-content` and `creator-research` skills, Typefully workflow, and analytics instructions should all point to this specification after implementation.
 
 ## Failure Handling
 
 - If a source cannot be transcribed or downloaded, preserve available metadata and clearly mark the missing evidence.
+- If creator collection is incomplete, preserve the coverage manifest and state the sampling limitation rather than claiming a complete feed.
+- If no creator candidate meets the qualification threshold, record an honest empty run and do not manufacture ideas.
+- If creator research requires a new paid provider, social interaction, contact enrichment, or credential disclosure, stop and request explicit authorization.
 - If a Codex task cannot be read, ask for an accessible task link or pasted transcript.
 - If a claim is unstable or consequential, verify it before public use.
 - If a source would produce generic content without Anton's input, ask one focused question rather than drafting filler.
@@ -299,6 +362,8 @@ The implemented repository system is complete when:
 6. Apify can collect a capped public snapshot and the repository can summarize results without storing reactor or commenter personal data.
 7. The four content pillars and Monday/Wednesday/Friday rhythm are documented consistently.
 8. No workflow step weakens the privacy, attribution, claim-verification, or publishing-approval boundaries.
+9. Creator research can preserve a bounded watchlist, timestamped coverage evidence, qualified candidates, and a source-intake handoff without social interaction or personal contact data.
+10. Strategic content choices can be pressure-tested through competing lenses, an explicit disagreement map, and evidence-based tripwires without presenting simulations as real expert review.
 
 ## Deferred Scope
 
@@ -308,4 +373,3 @@ The implemented repository system is complete when:
 - Email capture, newsletter nurture, and CRM integration.
 - X and Instagram publishing cadence.
 - Automated publishing without per-post approval.
-

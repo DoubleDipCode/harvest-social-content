@@ -7,3 +7,6 @@ generated-media/
 .env.*
 .typefully/
 *.log
+
+# private/raw creator research payloads and downloaded media
+.local/creator-research/
