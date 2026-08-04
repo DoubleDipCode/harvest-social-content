@@ -15,7 +15,7 @@ No skill was installed or executed. No account was connected, no personal contac
 | # | Transcript item | Identity confidence | Local state | Recommendation |
 | --- | --- | --- | --- | --- |
 | 1 | Head of Content by Brad Automates | High | Not installed | Adapt selected research patterns; do not install wholesale yet |
-| 2 | AI SEO | High | Installed, local v1.0.0; upstream v2.2.0 | Useful; review and deliberately update before relying on it |
+| 2 | AI SEO | High | Installed and updated to upstream v2.2.0 on 2026-08-04 | Useful; verify time-sensitive claims before relying on them |
 | 3 | Brand Guideline | Medium | Anthropic `brand-guidelines` installed | Do not use as Anton's brand system; it applies Anthropic's visual identity |
 | 4 | Anthropic marketing plugin | High | Not installed | Useful reference pack; install only if its connector surface is intentionally scoped |
 | 5 | Marketing Council | High | Not installed | Useful for structured dissent and idea pressure-testing; never treat simulation as evidence |
@@ -46,7 +46,7 @@ No skill was installed or executed. No account was connected, no personal contac
 
 - Canonical source: [`ai-seo` in coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/main/skills/ai-seo)
 - Repository snapshot: MIT; 42,920 stars and 6,763 forks at review time; last push 2026-07-29. Skills.sh reported about 98,100 installs for `ai-seo` at review time.
-- Local state: installed version is 1.0.0; current upstream metadata reports 2.2.0.
+- Local state: updated from 1.0.0 to the inspected canonical upstream 2.2.0 on 2026-08-04. The installed directory was verified byte-for-byte against the isolated download; its frontmatter and JSON evaluation file parse successfully.
 - What it actually does: provides an audit and optimization framework for making content discoverable, extractable, and citable in AI-mediated search. It covers visibility checks, source/citation structure, platform differences, topical coverage, and machine-readable site material.
 - Correction to the Reel: this is not simply “rewrite content so ChatGPT and Claude rank it.” It is a guidance skill, and it cannot guarantee citations or ranking.
 - Strengths:
@@ -56,8 +56,8 @@ No skill was installed or executed. No account was connected, no personal contac
 - Concerns:
   - several quantitative claims inside the skill need source-by-source verification before reuse;
   - platform behavior changes quickly;
-  - the local copy materially trails upstream, so results may differ from current documentation.
-- Verdict: **useful, with verification**. Review the upstream diff and update deliberately in a separate task. Use it for audits and hypotheses, not ranking promises.
+  - quantitative and platform-specific claims remain time-sensitive even after updating.
+- Verdict: **useful, with verification**. Use it for audits and hypotheses, not ranking promises. Recheck primary platform guidance before consequential SEO changes.
 
 ## 3. Brand Guideline
 
@@ -142,7 +142,7 @@ No skill was installed or executed. No account was connected, no personal contac
 ## Recommended Next Actions
 
 1. Borrow Head of Content's public creator watchlist, raw-data capture, outlier analysis, and durable run-folder patterns for the custom LinkedIn feed.
-2. Compare the installed AI SEO v1.0.0 with upstream v2.2.0 in a separate, reviewable update; do not silently upgrade it.
+2. Use the updated AI SEO v2.2.0 skill for evidence-gathering and audit structure, while independently verifying unstable platform and performance claims.
 3. Keep Anton's brand voice and product context in first-party repository documents; do not confuse Anthropic's `brand-guidelines` with a custom brand system.
 4. Borrow Marketing Council's disagreement map when ideas need pressure-testing, but ground final decisions in audience evidence and experiments.
 5. Keep Lessie enrichment/outreach and Campaign Launcher outside the Social Content trust boundary unless Anton explicitly opens a separate evaluation.
