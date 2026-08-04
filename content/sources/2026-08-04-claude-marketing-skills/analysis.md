@@ -67,6 +67,8 @@ Only the public cover was available. It shows Joshua Stevenson speaking into a h
 - Public: explain why skill evaluation should become stricter as tools move from advice to connected action.
 - Do not publish the tool list as a recommendation until the names, repositories, maintainers, and current capabilities are verified.
 
+The seven recoverable items have now been mapped and reviewed in [skill-review.md](skill-review.md). That review is an intake artifact, not authorization to install or execute any of them.
+
 ## Original LinkedIn Directions — Not Drafts
 
 ### 1. Recommended: “The more a skill can do, the less installation tells you”
