@@ -1,0 +1,157 @@
+{
+  "source_worktree": "/Users/anton/.codex/worktrees/1cf7e5c9-f2f6-43f6-9be9-b1cbd1f9f087/Social Content",
+  "source_head": "6e3a8aba61f9f5afd0b4eb39f48739c444301b71",
+  "preserved_files": [
+    {
+      "source_path": "README.md",
+      "main_state": "different",
+      "sha256": "7778f8aa2c775af4ccf2e610e58f0feda963df9e1c3b92b4baed2f3fface36b5",
+      "current_main_sha256": "c3f610f6622345d7de78069afba4266024a6ba468a28e98342ba79c37272ed9c"
+    },
+    {
+      "source_path": ".gitignore",
+      "main_state": "different",
+      "sha256": "f1de9c907b977c553a38434948fc9428614ff157ea26ec3c6cdfcfe78605fd38",
+      "current_main_sha256": "1a2a3e8a98c62896f30c4b62ebe0f18949e8041d7ddeb149f946e8d28d02abd9"
+    },
+    {
+      "source_path": "AGENTS.md",
+      "main_state": "different",
+      "sha256": "7ccc113856eb31926b1694b86ab4f91be938b7d3ac383f68e2c327f2aafda685",
+      "current_main_sha256": "b559912b4b9807612172590c5ccf17a7631afdca4d3889665aaa04f852538387"
+    },
+    {
+      "source_path": "harvest-social-content/SKILL.md",
+      "main_state": "different",
+      "sha256": "e6d942094ae82f8f78185ff2aa7df6667973f31fd65ed9ed4c81f4a861f3e70a",
+      "current_main_sha256": "86bb6f5550621ea210c1321cc289ecd67bcc77e5c7cd6f307057c1f7237589a2"
+    },
+    {
+      "source_path": "harvest-social-content/references/platform-formats.md",
+      "main_state": "different",
+      "sha256": "96bfe8e6be304c9197673c551785dded34777f8b6fcd1cf6250ca378bf882d33",
+      "current_main_sha256": "5a478126d987f677acd4990953a6cf2edc0a1f2d03313820ff4b0e51ae482c0c"
+    },
+    {
+      "source_path": "content/voice.md",
+      "main_state": "different",
+      "sha256": "8290ad6b5e82ea4243b70224f9eb7c1d77437bf68a38d67ab26b01e11d2929b6",
+      "current_main_sha256": "3fa9e5d9299c372fffc1a64db15613f0c622eb40a87757009d73c246215bc5a0"
+    },
+    {
+      "source_path": "content/published.md",
+      "main_state": "different",
+      "sha256": "be1cfa19f857bfbb9603c2365231bcdcc01bccef1b47b82f63d137946f08c0d3",
+      "current_main_sha256": "aea5a91e3bc6ace08a85322b05f2e7435ed4826ef75f28ac5c3aff8d07826c1c"
+    },
+    {
+      "source_path": "content/post-formats.md",
+      "main_state": "different",
+      "sha256": "e05dbb9957bdb970575b7a1f5195eaf87079ba01ea347fc7d0adaa1dbae57e0a",
+      "current_main_sha256": "b3a336b6144986cf86bee09a20e45b7035eed0f40fcd316eeb0380afc642361b"
+    },
+    {
+      "source_path": "content/systems.md",
+      "main_state": "different",
+      "sha256": "5460d90837b241af6501d673656abf580f18e0303a08493fa2e01fd0ad8c6442",
+      "current_main_sha256": "69a3ee6bbd659047b0e41a753366632c487a1ea1552c9f4fe7b8f1b3a3fab754"
+    },
+    {
+      "source_path": "content/idea-bank.md",
+      "main_state": "different",
+      "sha256": "82f7c46901eeae82b2df1713619d5c19fa610ddcf01d27b9f41d0f93389e4e52",
+      "current_main_sha256": "d4c8295149ee6cd747fb69c42a21bfa7ebab6c710540a767e801394977dc748a"
+    },
+    {
+      "source_path": "content/plans/2026-07-20-linkedin-plan.md",
+      "main_state": "different",
+      "sha256": "574acd51a9674d5a01a67a68657bf89dee1e2c4392d47651e9df686b037febc1",
+      "current_main_sha256": "acf4a6532cfd9d31332a484facd4c7dbefa71443ad5a9c25b6b1be2d6e5c5b7e"
+    },
+    {
+      "source_path": "content/drafts/x/codex-voice-walk-thread.md",
+      "main_state": "missing",
+      "sha256": "f71e94386770ead8614054852b7f717b3d6e82a55ab9237e29e27c94251b7c5d",
+      "current_main_sha256": null
+    },
+    {
+      "source_path": "content/drafts/linkedin/atoll-decisions-before-execution.md",
+      "main_state": "different",
+      "sha256": "e5e01d8fed60e1679ac9b36b6179357b668fba9b8438c2194a7ac66956393259",
+      "current_main_sha256": "c81de4a7e747834e7b154c0dd4f138fde25bf1041eb8ea1d2c9c8a9f5b515c7f"
+    },
+    {
+      "source_path": "content/drafts/linkedin/agent-autonomy-follows-verification.md",
+      "main_state": "missing",
+      "sha256": "7cceb4e442e88256aa48c1fe29a60ab8efa5e6e66967a80d638251cb1bd714f9",
+      "current_main_sha256": null
+    },
+    {
+      "source_path": "content/drafts/linkedin/introducing-atoll-founder-memo.md",
+      "main_state": "different",
+      "sha256": "91eed87b435a9555c5ef8e67ec9e49f3ae20d2cbdcc252ec820478c6d372948c",
+      "current_main_sha256": "21ccb97c3680edc3982eb7feea6304efd189cea8d9fa0069e137de86a7746c5b"
+    },
+    {
+      "source_path": "content/drafts/linkedin/introducing-atoll.md",
+      "main_state": "different",
+      "sha256": "2c99a916bc0be4eacd8f92a84227b6e3e0d5d9d8fef7b4bf2497fc22b30a208c",
+      "current_main_sha256": "4cabcfc3230bb219923019a06e70d8ec7177345ed341a7f9aee0504f6972863e"
+    },
+    {
+      "source_path": "content/drafts/linkedin/cheaper-ai-creates-more-work-for-me.md",
+      "main_state": "missing",
+      "sha256": "5520363efe0b6c62f02ac5633de76ff850488b6211728be90b1f879c06cbaafb",
+      "current_main_sha256": null
+    },
+    {
+      "source_path": "content/drafts/linkedin/codex-voice-walk.md",
+      "main_state": "missing",
+      "sha256": "f572ed44aa538624369309e95fffebb396a87b42191cf50195d4dc389120c216",
+      "current_main_sha256": null
+    },
+    {
+      "source_path": "content/inspiration/x-feed/platform-shortlist.md",
+      "main_state": "different",
+      "sha256": "8b7fcb6e364257c73245a399fb687d70a1d6105d32169d15928177870d188388",
+      "current_main_sha256": "a03aa87ca7d391bc9037273884e81299854cd2f85b1b623c9501d9658d7a0ae4"
+    },
+    {
+      "source_path": "content/inspiration/x-feed/README.md",
+      "main_state": "different",
+      "sha256": "8d23645bc3cd33c20f88fc7d5ef8d0aaf0a56e552cfeb128f212d9fa211f20f5",
+      "current_main_sha256": "1e99c0eec3ae2ce60a01a3f4db11ab408895b1acd2945415c05e4d54d07ff37c"
+    },
+    {
+      "source_path": "content/sources/2026-07-30-codex-voice-walk/source.md",
+      "main_state": "missing",
+      "sha256": "88fc2106cc8bd3e9038a267c31be6b6724db1164d636d17578ae503b1fd667cc",
+      "current_main_sha256": null
+    },
+    {
+      "source_path": "content/sources/2026-07-30-codex-voice-walk/analysis.md",
+      "main_state": "missing",
+      "sha256": "98be392b703ce9f6d44e59c7da868137bfac2a6a474ca704cd18aad1aca4ecb0",
+      "current_main_sha256": null
+    },
+    {
+      "source_path": "content/sources/2026-07-17-codex-cost-jevons-paradox/analysis.md",
+      "main_state": "different",
+      "sha256": "0bff6cc6160981b1d28c9fceb925b5ed1728c7b8f5822800518eb033553414f5",
+      "current_main_sha256": "55849fcabe516e79ee19e2d6d9ef0c90c35acbf07c012723f819ae09cf101dec"
+    },
+    {
+      "source_path": "content/sources/2026-07-20-loop-engineering/analysis.md",
+      "main_state": "different",
+      "sha256": "6d7a2cd0aaa14d87999141ab1b45dcd1ff386d7d66540f107b0d7a0f368c6570",
+      "current_main_sha256": "7944f9c682cf56db48fc71908bed34d1637f31ed61c94988eec6bd3c1eee340d"
+    },
+    {
+      "source_path": "docs/superpowers/specs/2026-07-17-social-content-operating-system-design.md",
+      "main_state": "different",
+      "sha256": "805cd8e4b82de5e783d88b7111622dcec3f252a46f97714efa8606ee73d5c09e",
+      "current_main_sha256": "0266e9f84f2273fe6a1d823fe8f61091019fa87c015148378dfed4e0c61ee1fb"
+    }
+  ],
+  "identical_files_already_in_main": 183
+}

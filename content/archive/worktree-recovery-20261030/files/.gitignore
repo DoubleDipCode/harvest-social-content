@@ -1,0 +1,10 @@
+# local/generated outputs
+generated-media/
+results/social_reels/
+.DS_Store
+
+# local secrets/config
+.env
+.env.*
+.typefully/
+*.log
